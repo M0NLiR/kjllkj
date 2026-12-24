@@ -11,5 +11,5 @@
     11	COPY . .
     12	RUN mkdir -p /app/data && chmod 777 /app/data
     13	
-    14	CMD ["python", "run.py"]
+    14	CMD ["python", "-m", "playerok_minimal.app"]
     15	
