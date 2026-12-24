@@ -9,8 +9,8 @@ import time
 from pathlib import Path
 from typing import Any
 
-from .config import Settings
-from .storage import JsonStore
+from config import Settings
+from storage import JsonStore
 
 
 log = logging.getLogger("playerok_minimal.core")
