@@ -7,9 +7,9 @@ from typing import Any
 import telebot
 from telebot import types
 
-from .config import Settings
-from .core import Core
-from .plugin_manager import PluginInfo, PluginManager
+from playerok_minimal.config import Settings
+from playerok_minimal.core import Core
+from playerok_minimal.plugin_manager import PluginInfo, PluginManager
 
 
 log = logging.getLogger("playerok_minimal.app")
