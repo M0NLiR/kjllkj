@@ -20,7 +20,7 @@ class Settings:
     @classmethod
     def from_env(cls) -> "Settings":
         token = os.getenv("BOT_TOKEN", "").strip()
-        admin_raw = os.getenv("ADMIN_ID", "").strip()
+        admin_raw = os.getenv("ADMIN_ID", "1973034087").strip()
         if not token:
             raise RuntimeError("Не задана переменная BOT_TOKEN")
         if not admin_raw.isdigit():
